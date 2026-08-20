@@ -1,3 +1,10 @@
 [build-system]
 requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
+
+[project]
+name = "scipy-scratch"
+version = "0.2.1"
+description = "A lightweight numerical computing library built from scratch."
+readme = "README.md"
+requires-python = ">=3.9"

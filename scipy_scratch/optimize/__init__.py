@@ -1,4 +1,4 @@
 from .root import newton
-from .minimize import minima
+from .minimize import minimize
 
-__all__ = ['newton', 'minima']
+__all__ = ['newton', 'minimize']
