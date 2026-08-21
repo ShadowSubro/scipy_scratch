@@ -15,7 +15,7 @@ A lightweight numerical computing library built from scratch in Python. The proj
 Clone the repository and install it in editable mode:
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/ShadowSubro/scipy_scratch
 cd scipy_project
 python -m pip install -e ".[test]"
 ```
