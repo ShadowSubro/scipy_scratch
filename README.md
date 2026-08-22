@@ -8,6 +8,7 @@ A lightweight numerical computing library built from scratch in Python. The proj
 - Newton-Raphson root finding for scalar functions.
 - BFGS-style unconstrained minimization with numerical gradients.
 - Gaussian elimination with partial pivoting for dense linear systems.
+- Gaussian elimination with partial pivoting for finding determinant of a matrix.
 - Pytest test suite and GitHub Actions CI.
 
 ## Installation
@@ -31,7 +32,7 @@ python -m pip install -e .
 ```python
 import math
 
-from scipy_scratch import minimize, newton, quad, solve
+from scipy_scratch import minimize, newton, quad, solve, det
 
 area = quad(math.sin, 0.0, math.pi)
 print(area)
@@ -44,6 +45,9 @@ print(result["x"], result["fun"])
 
 solution = solve([[3.0, 2.0], [1.0, 2.0]], [5.0, 5.0])
 print(solution)
+
+deter = det([[3.0, 2.0, 1.0], [1.0, 2.0, 3.0]], [5.0, 5.0, 5.0])
+print(deter)
 ```
 
 ## Running Tests
@@ -63,6 +67,7 @@ scipy_scratch/
     quad.py
   linalg/
     solve.py
+    det.py
   optimize/
     minimize.py
     root.py
